@@ -1,0 +1,4 @@
+// Fix for bluetooth_print namespace issue
+android {
+    namespace "com.example.property_tax_app"
+}

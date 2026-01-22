@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "489106416656",
+    "project_id": "property-tax-app-9ec15",
+    "storage_bucket": "property-tax-app-9ec15.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:489106416656:android:12030ee1caa72733cc1695",
+        "android_client_info": {
+          "package_name": "com.example.property_tax_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDvAddltO7bZSo7uAqNapzRcdSUY0VjHbw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
